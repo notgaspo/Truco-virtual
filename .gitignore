@@ -1,0 +1,8 @@
+# Compilados de .NET
+[Bb]in/
+[Oo]bj/
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo
